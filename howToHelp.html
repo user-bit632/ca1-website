@@ -15,7 +15,7 @@
 		<link rel="stylesheet" href="styles.css">		
 	</head>
 	<!-- When the page is loaded the setQuestion1() function fills in the contents for the first question-->
-	<body onLoad="setQuestion1()">
+	<body class="how-to-help-body" onLoad="setQuestion1()">
 		<div class="container">
 			<div class="navigation-bar">
 				<ul class="nav">
@@ -47,34 +47,32 @@
 		
 		
 		
-		<div class="container text-center" id="quiz">
+		<div class="container text-center" id="how-to-help-quiz">
 			<div class="row question-text">
-				<!-- The form has no contents in the HTML because the contents is filled in using Javascript. The setQuestion1() sets the contents for the first questions. -->
-				<!-- Doing it this way is more readable because all the contents for the quiz is in functions in the Javascript file. -->
-				<p id="question-number"></p>
-				<p id="question-text"></p>
-				<a id="question-link" href="" target="_blank"></a>
+				<p id="question-number">Question 1</p>
+				<p id="question-text">Recycling is important to reduce how much waste ends up in landfills and pollutes the land.<br>According to this guide on recycling by mywaste.ie, In Ireland, What bin should be used to dispose of plastic waste?</p>
+				<a id="question-link" href="https://mywaste.ie/dispose-waste/at-home/three-bin-system/" target="_blank">https://mywaste.ie/dispose-waste/at-home/three-bin-system/</a>
 			</div>
 			<br>
 			<div class="row">
 				<div class="col question-image-div">
-					<img id="question-image" class="question-image-div" alt="" src="">
+					<img id="question-image" class="question-image-div" alt="Large pile of junk and scrap" src="images/landfill_OZ.webp">
 				</div>
 				<div class="col answers">
-					<form name="Quiz" class="form-field">
+					<form name="quiz" class="form-field">
 						<!-- input tag is the radio button. If all the radio buttons have the same name then you will only be able to choose 1 -->
 						<input class="radio" name="radios" type="radio" id="answer1" />
 						<!-- label tag is the text next to the button. The for attribute links the text to the button so that you can also click the text -->
-						<label id="answer-1-text" for="answer1"></label>
+						<label id="answer-1-text" for="answer1">The recycling bin</label>
 						  
 						<input class="radio" name="radios" type="radio" id="answer2" />
-						<label id="answer-2-text" for="answer2"></label>
+						<label id="answer-2-text" for="answer2">The brown bin</label>
 						  
 						<input class="radio" name="radios" type="radio" id="answer3" />
-						<label id="answer-3-text" for="answer3"></label>
+						<label id="answer-3-text" for="answer3">The residual waste bin</label>
 						  
 						<input class="radio" name="radios" type="radio" id="answer4" />
-						<label id="answer-4-text" for="answer4"></label>
+						<label id="answer-4-text" for="answer4">Any bin, It does not matter</label>
 						
 						<!-- If there is an issues with the form validation, like if the user doesn't select anything this span will show the error message -->
 						<span id="error-span"></span>
