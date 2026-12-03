@@ -90,9 +90,44 @@ Author: Oskar Zygula
 }
 
 
+/* Change color of the submit button based on if the user is using dark or light mode */
+@media (prefers-color-scheme: dark) {
+	.how-to-help-submit-button {
+		background-color: #106B25;
+	}
+
+	.how-to-help-submit-button:hover {
+		background-color: #117829;
+	}
+}
+
+@media (prefers-color-scheme: light) {
+	.how-to-help-submit-button {
+		background-color: #17C23F;
+	}
+
+	.how-to-help-submit-button:hover {
+		background-color: #1ED448;
+	}
+}
+
+
 /* Add some space above the footer to make the page less crowded */
-footer {
+#how-to-help-footer {
 	margin-top: 32px;
+}
+
+/* Change background color of the footer based on if the user is using dark or light mode */
+@media (prefers-color-scheme: dark) {
+	#how-to-help-footer {
+		background-color: #171A0F
+	}
+}
+
+@media (prefers-color-scheme: light) {
+	#how-to-help-footer {
+		background-color: #DDE3DA
+	}
 }
 
 /* Hide the image in the quiz if the screen is smaller than 1018 pixels as it takes up too much space*/
