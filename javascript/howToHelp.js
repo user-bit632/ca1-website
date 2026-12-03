@@ -91,8 +91,13 @@ function submitAnswer() {
 	
 	// || means OR
 	// ! means NOT
-	if (!(answer1 || answer2 || answer3 || answer4)) { 
+	const error = document.getElementById("error-span");
+	if (!(answer1 || answer2 || answer3 || answer4)) {
+		error.textContent = "Please select an answer";
 		return
+	} else {
+		// Clear the error if the users selects something
+		error.textContent = "";
 	}
 	
 	// The correct answer will depend on the current question. This switch statement runs the code for the question we are currentlly on.
@@ -141,7 +146,7 @@ function submitAnswer() {
 			if (answer3 == true) {
 				alert("Correct!");
 				document.getElementById("answer3").checked = false;
-				document.getElementById("quiz").classList.add("hide");
+				document.getElementById("how-to-help-quiz").classList.add("hide");
 				document.getElementById("afterQuizElement").classList.remove("hide");
 				break;
 			} else {
@@ -155,6 +160,6 @@ function submitAnswer() {
 function restartQuiz() {
 	currentQuestion = 1;
 	setQuestion1();
-	document.getElementById("quiz").classList.remove("hide");
+	document.getElementById("how-to-help-quiz").classList.remove("hide");
 	document.getElementById("afterQuizElement").classList.add("hide");
 }

@@ -1,3 +1,4 @@
+<!-- Home Page - Chinonso Uchegbu -->
 <!DOCTYPE html>
 <html lang="en">
 	<head>
@@ -5,20 +6,29 @@
 		<meta name="author" content="Chinonso Uchegbu">
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<meta name="keyword" content="Sustainable Development Goals, Life On Land, Global Goals, Sustainability">
+		<meta name="description" content="Home page of our Life on Land website about Sustainable Development Goal 15">
+		<meta name="keywords" content="Sustainable Development Goals, Life On Land, Global Goals, Sustainability">
 		<meta name="robots" content="none, noimageindex, noarchive, nocache">
-		
+
 		<!-- Bootstrap CSS -->
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-		<!-- Our stylesheet -->
+		<!-- Google font for body text -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+		<!-- Our shared stylesheet -->
 		<link rel="stylesheet" href="styles.css">
 	</head>
-	<body>
+	<body id="top" class="home-page">
+		<!-- Skip link: lets keyboard and screen reader users jump past the menu -->
+		<a class="home-skip-link" href="#main-content">Skip to main content</a>
+
+		<!-- Navigation (same on every page) -->
 		<div class="container">
 			<div class="navigation-bar">
 				<ul class="nav">
 				  <li class="nav-item">
-					<a class="nav-link active" aria-current="page" href="index.html">Home Page</a> <!-- the active class highlights the button. aria-current="page" tells screen readers that this button is selected --> 
+					<a class="nav-link active" aria-current="page" href="index.html">Home Page</a> <!-- the active class highlights the button. aria-current="page" tells screen readers that this button is selected -->
 				  </li>
 				  <li class="nav-item">
 					<a class="nav-link" href="howToHelp.html">How To Help</a>
@@ -32,8 +42,189 @@
 				</ul>
 			</div>
 		</div>
-		
+
+		<!-- Hero section (cheetah photo is set as the background in styles.css) -->
+		<header class="home-hero">
+			<div class="container">
+				<p class="home-hero-goal">Sustainable Development Goal 15</p>
+				<h1>Life On Land</h1>
+				<p class="home-hero-text">Protect, restore and promote the sustainable use of forests, land and the wildlife that lives there.</p>
+				<!-- links to the section with id="facts" further down the page -->
+				<a class="home-btn" href="#facts">Explore the facts</a>
+			</div>
+		</header>
+
+		<main id="main-content">
+
+			<!-- About the goal -->
+			<section class="container home-section">
+				<div class="row align-items-center g-4">
+					<div class="col-md-6">
+						<h2>What is Life On Land?</h2>
+						<p>Life On Land is one of the 17 Global Goals agreed by the United Nations in 2015. It is about looking after the land we live on: the forests, mountains, grasslands and soil, and the millions of plants and animals that depend on them.</p>
+						<p>Forests are home to more than 80% of all land-based animals, plants and insects, and around 1.6 billion people depend on forests for their living. When land is damaged, wildlife and people both lose out.</p>
+					</div>
+					<div class="col-md-6">
+						<img class="home-img" src="images/CU-forest.jpg" alt="Sunlight shining through the trees of a green forest" width="600" height="400">
+					</div>
+				</div>
+			</section>
+
+			<!-- Facts in numbers -->
+			<section class="home-facts" id="facts">
+				<div class="container">
+					<h2>The problem in numbers</h2>
+					<div class="row g-4 text-center">
+						<div class="col-6 col-lg-3">
+							<p class="home-stat">1 million</p>
+							<p>species of animals and plants are at risk of extinction</p>
+						</div>
+						<div class="col-6 col-lg-3">
+							<p class="home-stat">10 million</p>
+							<p>hectares of forest are lost every year</p>
+						</div>
+						<div class="col-6 col-lg-3">
+							<p class="home-stat">40%</p>
+							<p>of the planet's land is degraded</p>
+						</div>
+						<div class="col-6 col-lg-3">
+							<p class="home-stat">75%</p>
+							<p>of the land has been severely changed by humans</p>
+						</div>
+					</div>
+					<p class="home-source">Sources: IPBES Global Assessment (2019), FAO Global Forest Resources Assessment (2020), UNCCD Global Land Outlook (2022).</p>
+				</div>
+			</section>
+
+			<!-- Interactive 1: animal cards with a "Learn more" button -->
+			<section class="container home-section">
+				<h2>Animals that need our help</h2>
+				<p>Click "Learn more" to find out about each animal.</p>
+				<div class="row g-4">
+
+					<div class="col-md-4">
+						<div class="home-card">
+							<img class="home-img" src="images/CU-orangutan.jpg" alt="A Sumatran orangutan resting on a wooden log" width="400" height="300">
+							<h3>Sumatran Orangutan</h3>
+							<p class="home-status home-status-cr">Critically Endangered</p>
+							<button class="home-btn" type="button" id="btn-orangutan" onclick="toggleInfo('info-orangutan', 'btn-orangutan')">Learn more</button>
+							<div class="home-more-info" id="info-orangutan">
+								<p>Only about 14,000 are left in the wild. Their rainforest home in Indonesia is being cut down for palm oil farms and logging.</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="home-card">
+							<img class="home-img" src="images/CU-rhino.jpg" alt="A black rhino standing in green bushland" width="400" height="300">
+							<h3>Black Rhino</h3>
+							<p class="home-status home-status-cr">Critically Endangered</p>
+							<button class="home-btn" type="button" id="btn-rhino" onclick="toggleInfo('info-rhino', 'btn-rhino')">Learn more</button>
+							<div class="home-more-info" id="info-rhino">
+								<p>About 6,500 are left. They are hunted illegally for their horns, even though the horn is made of the same material as our fingernails.</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="home-card">
+							<img class="home-img" src="images/CU-gorilla.jpg" alt="A mountain gorilla sitting among green plants" width="400" height="300">
+							<h3>Mountain Gorilla</h3>
+							<p class="home-status home-status-en">Endangered</p>
+							<button class="home-btn" type="button" id="btn-gorilla" onclick="toggleInfo('info-gorilla', 'btn-gorilla')">Learn more</button>
+							<div class="home-more-info" id="info-gorilla">
+								<p>A success story! Thanks to protection, their numbers grew to over 1,000 and in 2018 they moved up from Critically Endangered to Endangered.</p>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</section>
+
+			<!-- Interactive 2: "Did you know?" fact button -->
+			<section class="container home-section">
+				<div class="home-dyk">
+					<h2>Did you know?</h2>
+					<!-- aria-live makes screen readers read out the new fact when it changes -->
+					<p id="fact-text" aria-live="polite">Forests cover about 31% of all the land on Earth.</p>
+					<button class="home-btn" type="button" onclick="nextFact()">Show me another fact</button>
+				</div>
+			</section>
+
+			<!-- Interactive 3: quick quiz -->
+			<section class="container home-section">
+				<h2>Quick quiz</h2>
+				<p>How much do you know about Life On Land? Pick an answer for each question.</p>
+				<div class="home-quiz">
+
+					<fieldset>
+						<legend>1. Which Global Goal number is Life On Land?</legend>
+						<label><input type="radio" name="q1"> Goal 13</label>
+						<label><input type="radio" name="q1"> Goal 14</label>
+						<label><input type="radio" name="q1" id="q1-correct"> Goal 15</label>
+					</fieldset>
+
+					<fieldset>
+						<legend>2. How many species are at risk of extinction?</legend>
+						<label><input type="radio" name="q2"> 10 thousand</label>
+						<label><input type="radio" name="q2"> 100 thousand</label>
+						<label><input type="radio" name="q2" id="q2-correct"> 1 million</label>
+					</fieldset>
+
+					<fieldset>
+						<legend>3. Which animal moved from Critically Endangered to Endangered in 2018?</legend>
+						<label><input type="radio" name="q3"> Black rhino</label>
+						<label><input type="radio" name="q3" id="q3-correct"> Mountain gorilla</label>
+						<label><input type="radio" name="q3"> Sumatran orangutan</label>
+					</fieldset>
+
+					<button class="home-btn" type="button" onclick="checkQuiz()">Check my answers</button>
+					<p id="quiz-result" class="home-result" aria-live="polite"></p>
+				</div>
+			</section>
+
+			<!-- Interactive 4: pledge form with validation -->
+			<section class="home-pledge">
+				<div class="container">
+					<h2>Make a pledge</h2>
+					<p>Tell us one thing you will do to help life on land.</p>
+					<p>
+						<label for="pledge-name">Your first name</label>
+						<input type="text" id="pledge-name" placeholder="Enter name">
+						<span class="home-error" id="name-error"></span>
+					</p>
+					<p>
+						<label for="pledge-action">I will...</label>
+						<select id="pledge-action">
+							<option value="">-- Choose an action --</option>
+							<option value="plant a tree">Plant a tree</option>
+							<option value="recycle more paper">Recycle more paper</option>
+							<option value="buy products with sustainable palm oil">Buy products with sustainable palm oil</option>
+							<option value="volunteer for a local nature group">Volunteer for a local nature group</option>
+							<option value="tell my friends about Life On Land">Tell my friends about Life On Land</option>
+						</select>
+						<span class="home-error" id="action-error"></span>
+					</p>
+					<button class="home-btn" type="button" onclick="validatePledge()">Make my pledge</button>
+					<p id="pledge-thanks" class="home-result" aria-live="polite"></p>
+				</div>
+			</section>
+
+		</main>
+
+		<!-- Back to top link (goes to id="top" on the body) -->
+		<a class="home-top-btn" href="#top" aria-label="Back to top">&#8593;</a>
+
+		<!-- Footer -->
+		<footer class="home-footer">
+			<p>&copy; 2026 Life On Land | Home page by Chinonso Uchegbu</p>
+			<!-- Photo credits: the licences ask us to name the photographers -->
+			<p class="home-credits">Photos from Wikimedia Commons: cheetah, gorilla and rhino by Charles J. Sharp (CC BY-SA 4.0), forest by Dietmar Rabich (CC BY-SA 4.0), orangutan by H. Zell (CC BY-SA 3.0).</p>
+		</footer>
+
 		<!-- Bootstrap -->
-	    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+		<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+		<!-- My JavaScript (inside the javascript folder) -->
+		<script src="javascript/index.js"></script>
 	</body>
 </html>
