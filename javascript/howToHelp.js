@@ -146,6 +146,7 @@ function submitAnswer() {
 			if (answer3 == true) {
 				alert("Correct!");
 				document.getElementById("answer3").checked = false;
+				// Since this is the final question we need to hide the quiz and show the after quiz element
 				document.getElementById("how-to-help-quiz").classList.add("hide");
 				document.getElementById("afterQuizElement").classList.remove("hide");
 				break;
@@ -160,6 +161,7 @@ function submitAnswer() {
 function restartQuiz() {
 	currentQuestion = 1;
 	setQuestion1();
+	// Bring back the quiz after the user clicks to restart the quiz
 	document.getElementById("how-to-help-quiz").classList.remove("hide");
 	document.getElementById("afterQuizElement").classList.add("hide");
 }
