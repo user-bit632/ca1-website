@@ -143,13 +143,15 @@ Author: Oskar Zygula
 }
 
 
-
-
 /* Su Myat Noe Htet */ 
 
 
 .navigation-bar{
 	margin: 8px;
+}
+.facts_row{
+	padding: 25px;
+	margin: 20px;
 }
 
 .row_two{
@@ -159,23 +161,47 @@ Author: Oskar Zygula
 	gap: 80px;
 }
 
-.row_two_left{
+#row_two_left{
 	width: 50%;
 }
 
-.row_two_right{
+#row_two_right{
 	display: flex;
 	width: 50%;
 	gap: 20px;
 	justify-content: flex-end;
 }
 
-.row_three{
+#row_three{
 	display: flex;
 	gap: 20px;
 	margin: 10px;
 	padding: 20px;
 	
+}
+
+@media (prefers-color-scheme: dark) {
+	.BodyBackground_Facts {
+		background-color: #17202A;
+	}
+}
+
+@media (prefers-color-scheme: light) {
+	.BodyBackground_Facts {
+		background-color: #EAF2E8;
+	}
+}
+
+@media (prefers-color-scheme: dark) {
+	.section h3{
+		color: #CAE65C;
+	}
+}
+
+@media (prefers-color-scheme: light) {
+	.section h3{
+		color: #3582A1;
+	}
 }
 
 .section{
@@ -191,7 +217,6 @@ Author: Oskar Zygula
 
 h3{
 	font-size: 36px;
-	color: black;
 	font-weight: bold;
 	
 }
@@ -204,6 +229,23 @@ h3{
 	font-size: 25px;
 	color: white;
 	background-color: black;	
+}
+
+.btn1{
+	border-radius: 5px;
+	border: 2px solid black;
+}
+
+@media (prefers-color-scheme: dark) {
+	.btn1{
+		background-color: #0BA36D;
+	}
+}
+
+@media (prefers-color-scheme: light) {
+	.btn1{
+		background-color: #CFAC1F;
+	}
 }
 
 .image{
@@ -226,7 +268,6 @@ h3{
 .recycle{
 	background-image: url("images/recycle.png");
 }
-
 
 
 h2{
@@ -252,6 +293,9 @@ h2{
 	align-items: center;
 	font-size: 20px;
 }
+
+
+
 .row_four_right:hover{
 	background-color: brown;
 }
@@ -265,16 +309,21 @@ h2{
 	font-size: 20px;
 }
 
+
 .form-quiz{
 	padding: 20px;
-	border-radius: 10px;
-	background-color: #f5f5f5;
 }
 
 .form-quiz label{
 	display: block;
 	font-size: 20px;
 }
+
+#question-text{
+	font-size: 20px;
+	font-weight: bold;
+}
+
 
 h1{
 	font-size: 50px;
@@ -283,5 +332,35 @@ h1{
 	margin: 10px;
 	text-align: center;
 }
+
+
+.form label{
+	display: inline-block;
+	text-align: left;
+	width: 200px;
+	margin-bottom: 20px;
+	border-radius: 10px;	
+}
+
+.form input{
+	flex: 1;
+	padding: 10px;
+	border: 1px solid black;
+	border-radius: 12px;
+	width: 400px;
+	font-size: 20px;
+}
+
+.form{
+	padding: 25px;
+	margin: 30px;
+	max-width: 100%;
+	border: 80%;
+	border: 2px solid black;
+	text-align: center;
+}
+
+
+
 
 /* Su Myat Noe Htet */
